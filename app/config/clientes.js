@@ -18,12 +18,5 @@ window.CIC_CLIENTES = [
     nome: 'Martha Guterres',
     supabaseUrl: 'https://zrvrfxhzwzumvetgjure.supabase.co',
     chavePublica: 'sb_publishable_4ALB8vtUZGvMeX2KXpXjOQ_EP-YjrE8'
-  },
-  {
-    slug: 'vanessa-oliveira',
-    nome: 'Vanessa Oliveira',
-    supabaseUrl: 'https://otwxprouwlihkihtrbeq.supabase.co',
-    chavePublica: 'sb_publishable_IjpYWtCULX4o7OWvODoEBg_9XVw4Z1Q',
-    telasExtras: ['mensageria_carteira']
   }
 ];
