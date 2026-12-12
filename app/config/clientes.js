@@ -25,12 +25,5 @@ window.CIC_CLIENTES = [
     supabaseUrl: 'https://otwxprouwlihkihtrbeq.supabase.co',
     chavePublica: 'sb_publishable_IjpYWtCULX4o7OWvODoEBg_9XVw4Z1Q',
     telasExtras: ['mensageria_carteira']
-  },
-  {
-    slug: 'poliane-cardoso',
-    nome: 'Dra. Poliane Cardoso',
-    supabaseUrl: 'https://qfgqfeyztnoxvsckuqwk.supabase.co',
-    chavePublica: 'sb_publishable_867rzqytmCNWO9WkvJNwSg_LXW5FROZ',
-    rotulos: { 'Faturamento bruto': 'Cash Collected', 'bruto': 'cash collected', 'Bruto': 'Cash Collected', 'Ticket médio bruto': 'Ticket médio vendido' }
   }
 ];
