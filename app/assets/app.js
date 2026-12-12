@@ -6,8 +6,8 @@
 (function () {
   'use strict';
 
-  var BUILD = '2026-12-11a';
-  var MUDANCAS = 'Operação Poliane Cardoso removida do login espelhado (encerramento da operação)';
+  var BUILD = '2026-12-12a';
+  var MUDANCAS = 'Operação Vanessa Oliveira removida do login espelhado (encerramento da operação)';
 
   // Telas do MVP: chave (igual a perfil_menus.menu) -> rótulo, descrição e ícone
   var TELAS = {
